@@ -32,6 +32,23 @@ AppleALC
 - [Andrey1970AppleLife](https://github.com/Andrey1970AppleLife) 和 [vandroiy2013](https://github.com/vandroiy2013) 一直在维护Codec数据库
 - [ChatGPT](https://chatgpt.com)（OpenAI）和 [DeepSeek](https://www.deepseek.com)：为本分支的 AI 辅助维护与 CI 故障排查提供协助
 
+
+
+#### AI 协作贡献者
+
+<p align="left">
+  <a href="https://github.com/openai">
+    <img src="https://github.com/openai.png" width="80" height="80" alt="OpenAI" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/deepseek-ai">
+    <img src="https://github.com/deepseek-ai.png" width="80" height="80" alt="DeepSeek" />
+  </a>
+</p>
+
+- ChatGPT（OpenAI）：AI 辅助维护与 CI 故障排查
+- DeepSeek：AI 辅助维护与技术协作
+
 #### 安装
 最简单的安装介绍就在 [wiki](https://github.com/acidanthera/AppleALC/wiki) 上。
 最新版本的 AppleALC 驱动程序在 [Releases](https://github.com/acidanthera/AppleALC/releases) 页面。
