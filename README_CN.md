@@ -30,6 +30,7 @@ AppleALC
 - [roddy20](https://github.com/roddy20) 训练和研究的编解码器补丁
 - [vit9696](https://github.com/vit9696) 编写了软件并持续维护它
 - [Andrey1970AppleLife](https://github.com/Andrey1970AppleLife) 和 [vandroiy2013](https://github.com/vandroiy2013) 一直在维护Codec数据库
+- [ChatGPT](https://chatgpt.com)（OpenAI）和 [DeepSeek](https://www.deepseek.com)：为本分支的 AI 辅助维护与 CI 故障排查提供协助
 
 #### 安装
 最简单的安装介绍就在 [wiki](https://github.com/acidanthera/AppleALC/wiki) 上。
