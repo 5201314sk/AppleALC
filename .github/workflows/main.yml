@@ -31,6 +31,27 @@ jobs:
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) || exit 1
           src=$(printf '%s\n' "$src" | /usr/bin/sed 's|echo "OVERRIDE_PYTHON3=.*|echo "OVERRIDE_PYTHON3=$(command -v python3)" >> "$GITHUB_ENV"|; s|export OVERRIDE_PYTHON3=.*|export OVERRIDE_PYTHON3="$(command -v python3)"|')
           eval "$src" || exit 1
+      - name: Select Xcode
+        run: |
+          developer_dir="$(/usr/bin/xcode-select -p 2>/dev/null || true)"
+          if [ ! -d "$developer_dir" ]; then
+            for candidate in /Applications/Xcode*.app/Contents/Developer; do
+              if [ -d "$candidate" ]; then
+                developer_dir="$candidate"
+                break
+              fi
+            done
+          fi
+          if [ ! -d "$developer_dir" ]; then
+            echo "No valid Xcode Developer directory found"
+            ls -la /Applications
+            exit 1
+          fi
+          echo "Using Xcode Developer directory: $developer_dir"
+          echo "DEVELOPER_DIR=$developer_dir" >> "$GITHUB_ENV"
+          export DEVELOPER_DIR="$developer_dir"
+          /usr/bin/xcodebuild -version
+          /usr/bin/xcrun --find clang
       - name: Lilu Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
@@ -71,6 +92,27 @@ jobs:
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) || exit 1
           src=$(printf '%s\n' "$src" | /usr/bin/sed 's|echo "OVERRIDE_PYTHON3=.*|echo "OVERRIDE_PYTHON3=$(command -v python3)" >> "$GITHUB_ENV"|; s|export OVERRIDE_PYTHON3=.*|export OVERRIDE_PYTHON3="$(command -v python3)"|')
           eval "$src" || exit 1
+      - name: Select Xcode
+        run: |
+          developer_dir="$(/usr/bin/xcode-select -p 2>/dev/null || true)"
+          if [ ! -d "$developer_dir" ]; then
+            for candidate in /Applications/Xcode*.app/Contents/Developer; do
+              if [ -d "$candidate" ]; then
+                developer_dir="$candidate"
+                break
+              fi
+            done
+          fi
+          if [ ! -d "$developer_dir" ]; then
+            echo "No valid Xcode Developer directory found"
+            ls -la /Applications
+            exit 1
+          fi
+          echo "Using Xcode Developer directory: $developer_dir"
+          echo "DEVELOPER_DIR=$developer_dir" >> "$GITHUB_ENV"
+          export DEVELOPER_DIR="$developer_dir"
+          /usr/bin/xcodebuild -version
+          /usr/bin/xcrun --find clang
       - name: Lilu Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
@@ -96,6 +138,27 @@ jobs:
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) || exit 1
           src=$(printf '%s\n' "$src" | /usr/bin/sed 's|echo "OVERRIDE_PYTHON3=.*|echo "OVERRIDE_PYTHON3=$(command -v python3)" >> "$GITHUB_ENV"|; s|export OVERRIDE_PYTHON3=.*|export OVERRIDE_PYTHON3="$(command -v python3)"|')
           eval "$src" || exit 1
+      - name: Select Xcode
+        run: |
+          developer_dir="$(/usr/bin/xcode-select -p 2>/dev/null || true)"
+          if [ ! -d "$developer_dir" ]; then
+            for candidate in /Applications/Xcode*.app/Contents/Developer; do
+              if [ -d "$candidate" ]; then
+                developer_dir="$candidate"
+                break
+              fi
+            done
+          fi
+          if [ ! -d "$developer_dir" ]; then
+            echo "No valid Xcode Developer directory found"
+            ls -la /Applications
+            exit 1
+          fi
+          echo "Using Xcode Developer directory: $developer_dir"
+          echo "DEVELOPER_DIR=$developer_dir" >> "$GITHUB_ENV"
+          export DEVELOPER_DIR="$developer_dir"
+          /usr/bin/xcodebuild -version
+          /usr/bin/xcrun --find clang
       - name: Lilu Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
