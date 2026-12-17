@@ -25,7 +25,9 @@ jobs:
           path: MacKernelSDK
       - name: CI Bootstrap
         run: |
-          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) && eval "$src" || exit 1
+          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) || exit 1
+          src=$(printf '%s\n' "$src" | /usr/bin/sed 's|echo "OVERRIDE_PYTHON3=.*|echo "OVERRIDE_PYTHON3=$(command -v python3)" >> "$GITHUB_ENV"|; s|export OVERRIDE_PYTHON3=.*|export OVERRIDE_PYTHON3="$(command -v python3)"|')
+          eval "$src" || exit 1
       - name: Lilu Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
@@ -53,6 +55,9 @@ jobs:
     env:
       JOB_TYPE: ANALYZE
     steps:
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
       - uses: actions/checkout@v5
       - uses: actions/checkout@v5
         with:
@@ -60,7 +65,9 @@ jobs:
           path: MacKernelSDK
       - name: CI Bootstrap
         run: |
-          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) && eval "$src" || exit 1
+          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) || exit 1
+          src=$(printf '%s\n' "$src" | /usr/bin/sed 's|echo "OVERRIDE_PYTHON3=.*|echo "OVERRIDE_PYTHON3=$(command -v python3)" >> "$GITHUB_ENV"|; s|export OVERRIDE_PYTHON3=.*|export OVERRIDE_PYTHON3="$(command -v python3)"|')
+          eval "$src" || exit 1
       - name: Lilu Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
@@ -83,7 +90,9 @@ jobs:
           path: MacKernelSDK
       - name: CI Bootstrap
         run: |
-          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) && eval "$src" || exit 1
+          src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/ocbuild/master/ci-bootstrap.sh) || exit 1
+          src=$(printf '%s\n' "$src" | /usr/bin/sed 's|echo "OVERRIDE_PYTHON3=.*|echo "OVERRIDE_PYTHON3=$(command -v python3)" >> "$GITHUB_ENV"|; s|export OVERRIDE_PYTHON3=.*|export OVERRIDE_PYTHON3="$(command -v python3)"|')
+          eval "$src" || exit 1
       - name: Lilu Bootstrap
         run: |
           src=$(/usr/bin/curl -Lfs https://raw.githubusercontent.com/acidanthera/Lilu/master/Lilu/Scripts/bootstrap.sh) && eval "$src" || exit 1
