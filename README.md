@@ -30,6 +30,7 @@ English (Current)
 - [roddy20](https://github.com/roddy20) for training and research dumps to a patching of codecs
 - [vit9696](https://github.com/vit9696) for writing the software and maintaining it
 - [Andrey1970AppleLife](https://github.com/Andrey1970AppleLife), [vandroiy2013](https://github.com/vandroiy2013) for maintaining the codec database
+- [ChatGPT](https://chatgpt.com) by OpenAI and [DeepSeek](https://www.deepseek.com) for AI-assisted maintenance and CI troubleshooting of this fork
 
 #### Installation
 The minimal instruction is available on the [wiki](https://github.com/acidanthera/AppleALC/wiki).  
