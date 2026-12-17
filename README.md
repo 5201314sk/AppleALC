@@ -32,6 +32,23 @@ English (Current)
 - [Andrey1970AppleLife](https://github.com/Andrey1970AppleLife), [vandroiy2013](https://github.com/vandroiy2013) for maintaining the codec database
 - [ChatGPT](https://chatgpt.com) by OpenAI and [DeepSeek](https://www.deepseek.com) for AI-assisted maintenance and CI troubleshooting of this fork
 
+
+
+#### AI-assisted contributors
+
+<p align="left">
+  <a href="https://github.com/openai">
+    <img src="https://github.com/openai.png" width="80" height="80" alt="OpenAI" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/deepseek-ai">
+    <img src="https://github.com/deepseek-ai.png" width="80" height="80" alt="DeepSeek" />
+  </a>
+</p>
+
+- ChatGPT (OpenAI) — AI-assisted maintenance and CI troubleshooting
+- DeepSeek — AI-assisted maintenance and technical collaboration
+
 #### Installation
 The minimal instruction is available on the [wiki](https://github.com/acidanthera/AppleALC/wiki).  
 The prebuilt binaries are available on [releases](https://github.com/acidanthera/AppleALC/releases) page.
