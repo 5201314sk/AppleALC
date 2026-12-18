@@ -14,22 +14,7 @@
 				<string>Mic</string>
 			</array>
 			<key>IntSpeaker</key>
-			<dict>
-				<key>SignalProcessing</key>
-				<dict>
-					<key>SoftwareDSP</key>
-					<dict>
-						<key>DspFunction0</key>
-						<dict>
-							<key>FunctionInfo</key>
-							<dict>
-								<key>DspFuncInstance</key>
-								<integer>0</integer>
-								<key>DspFuncName</key>
-								<string>DspVirtualization</string>
-								<key>DspFuncProcessingIndex</key>
-								<integer>0</integer>
-							</dict>
+			<dict/>
 							<key>ParameterInfo</key>
 							<dict>
 								<key>1</key>
