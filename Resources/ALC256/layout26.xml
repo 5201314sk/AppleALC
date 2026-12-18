@@ -8,13 +8,7 @@
 			<array>
 				<integer>283902550</integer>
 			</array>
-			<key>Headphone</key>
-			<dict>
-				<key>MaximumBootBeepValue</key>
-				<integer>110</integer>
-				<key>MuteGPIO</key>
-				<integer>0</integer>
-			</dict>
+			
 			<key>Inputs</key>
 			<array>
 				<string>Mic</string>
@@ -1343,7 +1337,7 @@
 			<key>Outputs</key>
 			<array>
 				<string>IntSpeaker</string>
-				<string>Headphone</string>
+				
 			</array>
 			<key>PathMapID</key>
 			<integer>26</integer>
