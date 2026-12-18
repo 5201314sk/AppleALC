@@ -997,8 +997,7 @@
 					<integer>1</integer>
 					<key>LayoutID</key>
 					<integer>7</integer>
-				</dict>
-				<dict>
+				</dict>				<dict>
 					<key>AFGLowPowerState</key>
 					<data>
 					AwAAAA==
@@ -1997,8 +1996,7 @@
 					<key>WakeConfigData</key>
 					<data>
 					AUcMAg==
-					</data>
-					<key>WakeVerbReinit</key>
+					</data>					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
 				<dict>
@@ -2997,8 +2995,7 @@
 					<integer>1</integer>
 					<key>LayoutID</key>
 					<integer>18</integer>
-					<key>WakeConfigData</key>
-					<data>
+					<key>WakeConfigData</key>					<data>
 					AUcMAg==
 					</data>
 					<key>WakeVerbReinit</key>
@@ -3997,8 +3994,7 @@
 					<integer>1</integer>
 					<key>LayoutID</key>
 					<integer>11</integer>
-					<key>WakeConfigData</key>
-					<data>
+					<key>WakeConfigData</key>					<data>
 					AUcMAg==
 					</data>
 					<key>WakeVerbReinit</key>
@@ -4997,8 +4993,7 @@
 					<integer>24</integer>
 				</dict>
 				<dict>
-					<key>AFGLowPowerState</key>
-					<data>
+					<key>AFGLowPowerState</key>					<data>
 					AwAAAA==
 					</data>
 					<key>Codec</key>
@@ -5997,8 +5992,7 @@
 					<integer>283902578</integer>
 					<key>ConfigData</key>
 					<data>
-					ASccEAEnHQEBJx6gAScfkAFHHCABRx0BAUce
-					EwFHH5ABRwwCAYccMAGHHZABhx6BAYcfAQIX
+					ASccEAEnHQEBJx6gAScfkAFHHCABRx0BAUce					EwFHH5ABRwwCAYccMAGHHZABhx6BAYcfAQIX
 					HEACFx1AAhceIQIXHwE=
 					</data>
 					<key>FuncGroup</key>
@@ -6997,8 +6991,7 @@
 					</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
-					<key>LayoutID</key>
-					<integer>44</integer>
+					<key>LayoutID</key>					<integer>44</integer>
 					<key>WakeConfigData</key>
 					<data>
 					AUcMAg==
@@ -7997,8 +7990,7 @@
 					<key>ConfigData</key>
 					<data>
 					ASccEAEnHQABJx6gAScfmQFHHCABRx0AAUce
-					FwFHH5kBVxwwAVcdQAFXHiEBVx8BAZccUAGX
-					HZABlx6BAZcfAQFHDAI=
+					FwFHH5kBVxwwAVcdQAFXHiEBVx8BAZccUAGX					HZABlx6BAZcfAQFHDAI=
 					</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
@@ -8997,8 +8989,7 @@
 					<integer>283902616</integer>
 					<key>ConfigData</key>
 					<data>
-					ASccMAEnHQEBJx6gAScfkAF3HBABdx0BAXce
-					FwF3H5ABhxxwAYcdIAGHHosBhx8CAhccIAIX
+					ASccMAEnHQEBJx6gAScfkAF3HBABdx0BAXce					FwF3H5ABhxxwAYcdIAGHHosBhx8CAhccIAIX
 					HRACFx4rAhcfAwF3DAICFwwC
 					</data>
 					<key>FuncGroup</key>
@@ -9997,8 +9988,7 @@
 					<integer>283903592</integer>
 					<key>Comment</key>
 					<string>ALC668 Custom (Asus N750JV)</string>
-					<key>ConfigData</key>
-					<data>
+					<key>ConfigData</key>					<data>
 					ASccAAEnHQEBJx6mAScfkAFHHBABRx0BAUce
 					FwFHH5ABVxwfAVcdEAFXHiEBVx8DAWcc8AFn
 					HQABZx4AAWcfQAGHHPABhx0AAYceAAGHH0AB
@@ -10997,8 +10987,7 @@
 					</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
-					<key>LayoutID</key>
-					<integer>11</integer>
+					<key>LayoutID</key>					<integer>11</integer>
 					<key>WakeConfigData</key>
 					<data>
 					AUcMAg==
@@ -11997,8 +11986,7 @@
 				<dict>
 					<key>AFGLowPowerState</key>
 					<data>
-					AwAAAA==
-					</data>
+					AwAAAA==					</data>
 					<key>Codec</key>
 					<string>OPS Computer ALC897 by Andres ZeroCross</string>
 					<key>CodecID</key>
@@ -12997,8 +12985,7 @@
 					gAG3HUABtx4hAbcfAgG3DAIB1xzwAdcdAAHX
 					HgAB1x9AAecckAHnHQAB5x5DAecfmQ==
 					</data>
-					<key>FuncGroup</key>
-					<integer>1</integer>
+					<key>FuncGroup</key>					<integer>1</integer>
 					<key>LayoutID</key>
 					<integer>27</integer>
 					<key>WakeConfigData</key>
@@ -13997,8 +13984,7 @@
 					<data>
 					AWccQAFnHRABZx4hAWcfBAGXHDABlx0QAZce
 					gQGXHwQBpxwgAacdAQGnHqABpx+QAXccEAF3
-					HQEBdx4XAXcfkAFnDAIBdwwC
-					</data>
+					HQEBdx4XAXcfkAFnDAIBdwwC					</data>
 					<key>FuncGroup</key>
 					<integer>1</integer>
 					<key>LayoutID</key>
@@ -14997,8 +14983,7 @@
 					<key>FuncGroup</key>
 					<integer>1</integer>
 					<key>LayoutID</key>
-					<integer>3</integer>
-				</dict>
+					<integer>3</integer>				</dict>
 				<dict>
 					<key>AFGLowPowerState</key>
 					<data>
@@ -15997,8 +15982,7 @@
 					<key>WakeVerbReinit</key>
 					<true/>
 				</dict>
-				<dict>
-					<key>AFGLowPowerState</key>
+				<dict>					<key>AFGLowPowerState</key>
 					<data>
 					AwAAAA==
 					</data>
@@ -16997,8 +16981,7 @@
 					AAIFABE=
 					</data>
 					<key>WakeVerbReinit</key>
-					<true/>
-				</dict>
+					<true/>				</dict>
 				<dict>
 					<key>AFGLowPowerState</key>
 					<data>
@@ -17122,6 +17105,32 @@
 					<key>WakeConfigData</key>
 					<data>
 					AUcMAg==
+					</data>
+					<key>WakeVerbReinit</key>
+					<true/>
+				</dict>
+				<dict>
+					<key>Codec</key>
+					<string>nikich768 - Realtek ALC256 ASUS-X515JF-EJ012 var2</string>
+					<key>CodecID</key>
+					<integer>283902550</integer>
+					<key>ConfigData</key>
+					<data>
+					AUccEAFHHWEBRx4QAUcfkAIXHCACFx1xAhce
+					IQIXHwEBlxwwAZcdMQGXHoEBlx8BAaccQAGn
+					HTEBpx6BAacfAQEnHDABJx0BAScepgEnH5AB
+					NxzwATcdAAE3HgABNx9AAYcc8AGHHQABhx4A
+					AYcfQAG3HPABtx0AAbceAAG3H0ABtwwCAdcc
+					8AHXHQAB1x4AAdcfQAHnHPAB5x0AAeceAAHn
+					H0ACBQAQAgQAIAIFAEUCBFCJ
+					</data>
+					<key>FuncGroup</key>
+					<integer>1</integer>
+					<key>LayoutID</key>
+					<integer>26</integer>
+					<key>WakeConfigData</key>
+					<data>
+					AbcMAgGXByA=
 					</data>
 					<key>WakeVerbReinit</key>
 					<true/>
