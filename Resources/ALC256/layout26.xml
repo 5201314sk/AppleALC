@@ -14,7 +14,7 @@
 			<array>
 				<string>Mic</string>
 			</array>
-			<key>IntSpeaker</key>
+			<key>LineOut</key>
 			<dict>
 				<key>SignalProcessing</key>
 				<dict>
@@ -833,7 +833,7 @@
 			</dict>
 			<key>Outputs</key>
 			<array>
-				<string>IntSpeaker</string>
+				<string>LineOut</string>
 				<string>Headphone</string>
 			</array>
 			<key>PathMapID</key>
