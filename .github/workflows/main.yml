@@ -75,7 +75,7 @@ jobs:
 
   analyze-clang:
     name: Analyze Clang
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     env:
       JOB_TYPE: ANALYZE
     steps:
